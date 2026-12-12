@@ -1,4 +1,5 @@
 # Coffee Shop Sales Analysis & Interactive Dashboard – Excel
+![Coffee Shop Sales Dashboard](dashboard-preview.png)
 
 ## Project Overview
 This project focuses on analysing coffee shop sales data using Microsoft Excel to understand business performance, identify sales trends, and generate actionable business insights.
